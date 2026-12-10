@@ -2,4 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/Luces.DI/Luces.DI.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Luces.DI.Tests/Luces.DI.Tests.csproj" />
+  </Folder>
 </Solution>
